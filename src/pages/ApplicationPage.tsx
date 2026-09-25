@@ -74,8 +74,7 @@ export function ApplicationPage() {
                 marginHeight={0} 
                 marginWidth={0} 
                 title="Bit by Bit Coding Term 2 — Register"
-                className="w-full"
-              ></iframe>
+                className="w-full"></iframe>
             </div>
 
             <div className="absolute top-0 right-0 w-40 h-40 bg-gradient-to-br from-bit-lavender/10 dark:from-bit-lavender/5 to-transparent rounded-bl-full pointer-events-none"></div>
